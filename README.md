@@ -1,6 +1,5 @@
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/65ebed5a-ceb7-4029-8c7f-185313c12ab6" />
 
-
 # Mark32
 
 ### An ultrasonic text modem that runs in a single web page.
@@ -41,3 +40,6 @@ Because a browser page can be an application.
 Because sometimes the funniest possible transport is also the most understandable one.
 
 And because if we invite ridicule and still deliver the mail, the mail has been delivered.
+
+## Try it here:
+https://thesepeoplearenotyourfriends.github.io/mark32/
