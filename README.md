@@ -37,7 +37,7 @@ Because two nearby computers should be able to exchange a small piece of text wi
 
 Because a browser page can be an application.
 
-Because sometimes the funniest possible transport is also the most understandable one.
+Because sometimes the most ridiculous possible transport is also the most understandable one.
 
 And because if we invite ridicule and still deliver the mail, the mail has been delivered.
 
